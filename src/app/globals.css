@@ -40,3 +40,62 @@ a {
     color-scheme: dark;
   }
 }
+
+/* ================================
+   WEMALO THEME OVERRIDES (REAL)
+   ================================ */
+
+:root[data-awsui-color-mode="light"] {
+  /* LINKS */
+  --awsui-color-text-link-default: #ff7a00 !important;
+  --awsui-color-text-link-hover: #e56d00 !important;
+  --awsui-color-text-link-active: #cc6000 !important;
+
+  /* SIDENAV ACTIVE BORDER */
+  --awsui-color-border-item-focused: #ff7a00 !important;
+  --awsui-color-border-active: #ff7a00 !important;
+
+  /* PRIMARY BUTTON */
+  --awsui-color-background-button-primary-default: #ff7a00 !important;
+  --awsui-color-background-button-primary-hover: #e56d00 !important;
+  --awsui-color-background-button-primary-active: #cc6000 !important;
+
+  --awsui-color-border-button-primary-default: #ff7a00 !important;
+  --awsui-color-border-button-primary-active: #cc6000 !important;
+
+  /* FOCUS RING */
+  --awsui-color-border-item-focused: #ff7a00 !important;
+
+  /* Sidenav selected item background */
+  --awsui-color-background-sidenav-item-selected: #fff4e6 !important;
+
+  /* Hover color for navigation items */
+  --awsui-color-background-sidenav-item-hover: #ffeee0 !important;
+}
+:root[data-awsui-color-mode="dark"] {
+  /* LINKS */
+  --awsui-color-text-link-default: #ff7a00 !important;
+  --awsui-color-text-link-hover: #e56d00 !important;
+  --awsui-color-text-link-active: #cc6000 !important;
+
+  /* SIDENAV ACTIVE BORDER */
+  --awsui-color-border-item-focused: #ff7a00 !important;
+  --awsui-color-border-active: #ff7a00 !important;
+
+  /* PRIMARY BUTTON */
+  --awsui-color-background-button-primary-default: #ff7a00 !important;
+  --awsui-color-background-button-primary-hover: #e56d00 !important;
+  --awsui-color-background-button-primary-active: #cc6000 !important;
+
+  --awsui-color-border-button-primary-default: #ff7a00 !important;
+  --awsui-color-border-button-primary-active: #cc6000 !important;
+
+  /* FOCUS RING */
+  --awsui-color-border-item-focused: #ff7a00 !important;
+
+  /* Sidenav selected item background */
+  --awsui-color-background-sidenav-item-selected: #663e19 !important;
+
+  /* Hover color for navigation items */
+  --awsui-color-background-sidenav-item-hover: #804b1a !important;
+}

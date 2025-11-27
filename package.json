@@ -9,6 +9,10 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@cloudscape-design/components": "^3.0.1143",
+    "@cloudscape-design/components-themeable": "^3.0.1152",
+    "@cloudscape-design/global-styles": "^1.0.49",
+    "@cloudscape-design/theming-runtime": "^1.0.87",
     "next": "16.0.4",
     "react": "19.2.0",
     "react-dom": "19.2.0"

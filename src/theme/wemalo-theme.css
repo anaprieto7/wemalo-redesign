@@ -1,0 +1,25 @@
+:root {
+  /* CLOUDSCAPE PRIMARY COLOR OVERRIDES */
+  --color-primary: #ff7a00;
+  --color-primary-hover: #e56d00;
+  --color-primary-active: #cc6000;
+  --color-primary-focused: #ff7a00;
+
+  /* LINKS */
+  --color-text-link-default: #ff7a00;
+  --color-text-link-hover: #e56d00;
+  --color-text-link-active: #cc6000;
+
+  /* SIDE NAVIGATION ACTIVE / SELECTED */
+  --color-background-sidenav-item-selected: #fff7f0;
+  --color-border-item-focused: #ff7a00;
+
+  /* ACTIVE BORDER (izquierda) */
+  --color-border-active: #ff7a00;
+
+  /* BUTTONS */
+  --button-primary-default-background-color: #ff7a00;
+  --button-primary-default-border-color: #ff7a00;
+  --button-primary-hover-background-color: #e56d00;
+  --button-primary-active-background-color: #cc6000;
+}
