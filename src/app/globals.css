@@ -99,3 +99,27 @@ a {
   /* Hover color for navigation items */
   --awsui-color-background-sidenav-item-hover: #804b1a !important;
 }
+/* Barra hero superior para cada página (Dashboard, Goods Receipt, etc.) */
+.wemalo-page-hero {
+  /* fondo oscuro: puedes usar tu token o color Wemalo */
+  background-color: #050c16; /* o var(--color-background-layout-main) */
+  color: #ffffff;
+
+  /* quitamos el padding del ContentLayout para que el hero se pegue a los bordes */
+  margin-top: -24px;
+  margin-left: -24px;
+  margin-right: -24px;
+
+  /* y damos nuestro padding interno */
+  padding: 24px 32px 32px;
+}
+
+/* Breadcrumbs dentro del hero */
+.wemalo-page-hero__breadcrumbs {
+  margin-bottom: 8px;
+}
+
+/* opcional: quitar bordecito inferior del header si se ve raro */
+.wemalo-page-hero .awsui_header-variant-h1 {
+  border-bottom: none;
+}
